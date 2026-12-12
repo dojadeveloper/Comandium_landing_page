@@ -1,3 +1,5 @@
+import Image from "next/image"
+
 import { Reveal } from "@/components/reveal"
 import { Badge } from "@/components/ui/badge"
 
@@ -6,7 +8,7 @@ const cases = [
     badge: "Caso real · Con impresoras",
     quote:
       "Dejamos de perder pedidos entre cocina y salón, y por primera vez sabemos exactamente qué se vende cada semana.",
-    initial: "D",
+    logo: { src: "/clients/delis.webp", width: 400, height: 315 },
     name: "Equipo Deli's",
     detail: "Restaurante, Puebla — primer cliente de Comandium",
     facts: ["Comandas impresas por estación", "Reportes semanales"],
@@ -15,7 +17,7 @@ const cases = [
     badge: "Caso real · 100% digital",
     quote:
       "Dejamos de gastar en tickets y ahora nos organizamos digitalmente, Comandium llegó a mejorar nuestra operación.",
-    initial: "A",
+    logo: { src: "/clients/as-de-trebol.webp", width: 400, height: 379 },
     name: "Equipo As de Trébol",
     detail: "Restaurante, Puebla — primer cliente con KDS y cero papel",
     facts: [
@@ -56,8 +58,14 @@ export function Testimonial() {
             </div>
 
             <div className="group mt-auto flex items-center gap-3">
-              <div className="flex size-11 items-center justify-center rounded-full bg-primary font-heading font-bold text-primary-foreground transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-110">
-                {c.initial}
+              <div className="flex size-16 shrink-0 items-center justify-center rounded-xl border border-border bg-white p-1.5 shadow-sm transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-110">
+                <Image
+                  src={c.logo.src}
+                  width={c.logo.width}
+                  height={c.logo.height}
+                  alt={`Logo de ${c.name.replace("Equipo ", "")}`}
+                  className="max-h-full w-auto object-contain"
+                />
               </div>
               <div>
                 <div className="text-sm font-semibold text-foreground">

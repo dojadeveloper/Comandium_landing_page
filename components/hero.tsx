@@ -1,3 +1,4 @@
+import Image from "next/image"
 import { ArrowRight } from "lucide-react"
 
 import { Button } from "@/components/ui/button"
@@ -80,10 +81,33 @@ export function Hero() {
       </div>
 
       <div className="border-t border-border">
-        <p className="mx-auto max-w-6xl px-6 py-5 text-center text-sm text-muted-foreground">
-          Con la operación real de <strong className="text-foreground">Deli&apos;s</strong> (con impresoras) y{" "}
-          <strong className="text-foreground">As de Trébol</strong> (100% digital, sin papel) · Puebla, México
-        </p>
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-10 gap-y-4 px-6 py-6 text-sm text-muted-foreground">
+          <span>Operando hoy en Puebla, México:</span>
+          <span className="flex items-center gap-3">
+            <Image
+              src="/clients/delis.webp"
+              width={400}
+              height={315}
+              alt="Logo de Deli's"
+              className="h-10 w-auto"
+            />
+            <span>
+              <strong className="text-foreground">Deli&apos;s</strong> · con impresoras
+            </span>
+          </span>
+          <span className="flex items-center gap-3">
+            <Image
+              src="/clients/as-de-trebol.webp"
+              width={400}
+              height={379}
+              alt="Logo de As de Trébol"
+              className="h-11 w-auto"
+            />
+            <span>
+              <strong className="text-foreground">As de Trébol</strong> · 100% digital, sin papel
+            </span>
+          </span>
+        </div>
       </div>
     </section>
   )
