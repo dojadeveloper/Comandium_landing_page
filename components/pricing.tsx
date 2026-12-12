@@ -31,11 +31,13 @@ const plans = [
     features: [
       "Menú digital con QR",
       "Toma de órdenes por mesero",
-      "Impresión automática por estaciones",
+      "Comandas impresas por estación, en pantalla de cocina (KDS) o ambas",
+      "Pedidos para llevar con nombre del cliente",
       "Ticket de cobro por terminal",
       "Cambio de mesa y reapertura de órdenes",
       "Reportes exportables a Excel",
       "Panel admin de menú, usuarios y terminales",
+      "App instalable en celular, tablet y PC",
     ],
   },
   {
@@ -46,6 +48,8 @@ const plans = [
     featured: true,
     features: [
       "Todo lo de Básico",
+      "Ticket digital por QR: cero papel",
+      "Cierre de caja automático",
       "Autofactura con QR en el ticket",
       "Gestión de inventario inteligente",
       "Rendimiento de meseros",
@@ -78,7 +82,7 @@ const installationIncludes = [
   {
     icon: HardDrive,
     title: "Hardware instalado",
-    description: "Impresoras, terminales y equipo conectados y probados en tu local.",
+    description: "Impresoras o pantalla de cocina, terminales y equipo conectados y probados en tu local. En modo KDS no necesitas impresoras.",
   },
   {
     icon: GraduationCap,

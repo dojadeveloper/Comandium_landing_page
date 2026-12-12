@@ -2,7 +2,7 @@ import { ArrowRight } from "lucide-react"
 
 import { Button } from "@/components/ui/button"
 import { Reveal } from "@/components/reveal"
-import { Ticket } from "@/components/ticket"
+import { HeroMockup } from "@/components/hero-mockup"
 import { CountUp } from "@/components/count-up"
 import { WHATSAPP_DEMO_URL } from "@/lib/whatsapp"
 import { DEMO_URL } from "@/lib/demo"
@@ -28,7 +28,7 @@ export function Hero() {
           </h1>
 
           <p className="mt-6 max-w-md text-lg text-muted-foreground">
-            Comandium conecta menú, cocina, cobro y reportes en un solo sistema. Menos errores en las órdenes, cobros con trazabilidad por terminal, y datos reales para decidir qué platillos mueven tu negocio.
+            Comandium conecta menú, cocina, cobro y reportes en un solo sistema. Comandas impresas o en pantalla de cocina, tickets en papel o digitales por QR, y datos reales para decidir qué platillos mueven tu negocio.
           </p>
 
           <div className="mt-9 flex flex-wrap gap-4">
@@ -46,7 +46,8 @@ export function Hero() {
           </div>
 
           <p className="mt-9 text-sm text-muted-foreground">
-            <strong className="font-semibold text-foreground">Deli&apos;s</strong>, Puebla — primer restaurante operando con Comandium.
+            <strong className="font-semibold text-foreground">Deli&apos;s</strong> y{" "}
+            <strong className="font-semibold text-foreground">As de Trébol</strong>, Puebla — restaurantes operando con Comandium.
           </p>
         </Reveal>
 
@@ -56,7 +57,7 @@ export function Hero() {
         >
           <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_center,theme(colors.primary/18%),transparent_65%)]" />
           <div className="flex flex-col items-center gap-6 lg:mr-[-2rem]">
-            <Ticket className="rotate-2 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] hover:rotate-0" />
+            <HeroMockup />
             <div className="flex gap-6">
               {stats.map((stat) => (
                 <div
@@ -80,7 +81,8 @@ export function Hero() {
 
       <div className="border-t border-border">
         <p className="mx-auto max-w-6xl px-6 py-5 text-center text-sm text-muted-foreground">
-          Con la operación real de <strong className="text-foreground">Deli&apos;s</strong> · Puebla, México
+          Con la operación real de <strong className="text-foreground">Deli&apos;s</strong> (con impresoras) y{" "}
+          <strong className="text-foreground">As de Trébol</strong> (100% digital, sin papel) · Puebla, México
         </p>
       </div>
     </section>

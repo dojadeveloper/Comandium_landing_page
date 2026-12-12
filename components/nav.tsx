@@ -19,6 +19,7 @@ import {
 const links = [
   { href: "#problema", label: "El problema" },
   { href: "#como-funciona", label: "Cómo funciona" },
+  { href: "#modos", label: "Papel o digital" },
   { href: "#planes", label: "Planes" },
 ]
 

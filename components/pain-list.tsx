@@ -1,4 +1,4 @@
-import { CheckCircle2, CreditCard, LineChart, BookOpen } from "lucide-react"
+import { CheckCircle2, CreditCard, LineChart, BookOpen, Receipt } from "lucide-react"
 
 import { Reveal } from "@/components/reveal"
 import { SectionLabel } from "@/components/section-label"
@@ -8,6 +8,11 @@ const pains = [
     icon: CheckCircle2,
     title: "Errores por comandas en papel",
     body: "Letra ilegible, papeles perdidos y mala coordinación entre cocina caliente y fría generan platillos equivocados y clientes molestos.",
+  },
+  {
+    icon: Receipt,
+    title: "Gasto constante en papel e impresoras",
+    body: "Rollos de ticket, tóner e impresoras que fallan en plena hora pico. Un costo que se repite cada mes y que hoy puedes eliminar por completo.",
   },
   {
     icon: CreditCard,
